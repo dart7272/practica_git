@@ -1,1 +1,2 @@
-numero = 23
+numero1 = 23
+numero2 = 32
